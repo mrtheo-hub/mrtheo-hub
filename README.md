@@ -24,5 +24,3 @@ I'm Theodore, a developer from Jakarta. I build Discord bots, store systems, and
 ```text
 2cb263e (shinzu-payment-gateway) 1.1.0: changelog entry for the browser simulator
 ```
-
-<sub>Generated with [dotprofile](https://github.com/priotts/dotprofile-skill) from facts read from my repositories.</sub>
