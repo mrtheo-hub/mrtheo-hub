@@ -1,0 +1,44 @@
+{
+  "user": "mrtheo-hub",
+  "style": "terminal",
+  "variant": "github",
+  "language": "en",
+  "showProjects": true,
+  "stack": "selected",
+  "tagline": {
+    "text": "I build Discord bots, web stores, and community tools.",
+    "by": "user"
+  },
+  "bio": {
+    "text": "I'm Theodore, a developer from Jakarta. I build Discord bots, store systems, and websites, mostly in Python and Node.js, and I have helped run large online communities. I run Corset Studio and SHINZU Store.",
+    "by": "user"
+  },
+  "repos": [
+    {
+      "repo": "mrtheo-hub/shinzu-update",
+      "description": {
+        "text": "SHINZU Store storefront for Roblox, Redfinger and Discord services, with the catalog pulled live from the store's Discord bot.",
+        "by": "user"
+      }
+    },
+    {
+      "repo": "mrtheo-hub/shinzu-payment-gateway",
+      "description": "Per-bill dynamic QRIS for GoPay/GoBiz merchants, paid status from GoBiz, signed webhooks. Tested."
+    },
+    {
+      "repo": "mrtheo-hub/mark-defender",
+      "description": {
+        "text": "Discord security bot with a web dashboard. Stops raids and nukes, rebuilds deleted channels and roles.",
+        "by": "user"
+      }
+    },
+    {
+      "repo": "mrtheo-hub/ninetyra-football",
+      "description": {
+        "text": "AI football data platform built on API-Football. Next.js, Supabase and Redis, tested.",
+        "by": "user"
+      }
+    }
+  ],
+  "credit": true
+}
